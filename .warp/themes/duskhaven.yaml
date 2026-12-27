@@ -1,5 +1,5 @@
 # Accent color for UI elements
-accent: '#97c7e9'
+accent: '#74c4ee'
 cursor: '#f25e01'
 # Terminal background color
 background: '#0c1021'
@@ -11,20 +11,20 @@ foreground: '#fdfff1'
 # Ansi escape colors.
 terminal_colors:
   bright:
-    black:   '#272822'
+    black:   '#1a1f35'
     red:     '#e04a5f'
     green:   '#55ba30'
     yellow:  '#b3f63a'
-    blue:    '#6b8ab8'
+    blue:    '#6a94ea'
     magenta: '#ff0cac'
-    cyan:    '#97c7e9'
+    cyan:    '#74c4ee'
     white:   '#fdfff1'
   normal:
-    black:   '#272822'
+    black:   '#1a1f35'
     red:     '#e04a5f'
     green:   '#55ba30'
     yellow:  '#b3f63a'
-    blue:    '#6b8ab8'
+    blue:    '#6a94ea'
     magenta: '#ff0cac'
-    cyan:    '#97c7e9'
+    cyan:    '#74c4ee'
     white:   '#fdfff1'

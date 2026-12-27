@@ -515,9 +515,9 @@ base = "#1a1f35"  # bg_light, git branch bg
 
 overlay2 = "#a4a7a7"  # gray
 overlay1 = "#a4a7a7"  # gray
-overlay0 = "#505257"  # gray_dark
+overlay0 = "#6a6e80"  # gray_dark
 
-surface2 = "#505257"  # gray_dark
+surface2 = "#6a6e80"  # gray_dark
 surface1 = "#35384a"  # gray_darker
 surface0 = "#35384a"  # gray_darker
 
@@ -536,11 +536,11 @@ maroon = "#e04a5f"  # red
 peach = "#f25e01"  # orange
 yellow = "#b3f63a"  # yellow
 green = "#55ba30"  # green
-teal = "#97c7e9"  # blue_light
-sky = "#97c7e9"  # blue_light
-sapphire = "#6b8ab8"  # blue, dir fg
-blue = "#6b8ab8"  # blue
-lavender = "#97c7e9"  # blue_light, git branch fg
+teal = "#74c4ee"  # blue_light
+sky = "#74c4ee"  # blue_light
+sapphire = "#6a94ea"  # blue, dir fg
+blue = "#6a94ea"  # blue
+lavender = "#74c4ee"  # blue_light, git branch fg
 
 [palettes.custom1]
 # --- background ---

@@ -1,9 +1,9 @@
 # Duskhaven Yazi Theme
 # Palette source: ~/dev/lua/duskhaven.nvim/lua/duskhaven/palette.lua
 #   bg=#0c1021 bg_light=#1a1f35 bg_dark=#0a0d1a fg=#fdfff1 fg_dim=#d8d9c8
-#   orange=#f25e01 yellow=#b3f63a magenta=#ff0cac blue=#6b8ab8 blue_light=#97c7e9
-#   blue_dark=#3c5ea9 red=#e04a5f green=#55ba30 peach=#ea9a86 cream=#eadbb8
-#   gray=#a4a7a7 gray_dark=#505257 gray_darker=#35384a black=#272822
+#   orange=#f25e01 yellow=#b3f63a amber=#ffb454 magenta=#ff0cac blue=#6a94ea blue_light=#74c4ee
+#   blue_dark=#5a70ae red=#e04a5f green=#55ba30 peach=#ea9a86 cream=#eadbb8
+#   gray=#a4a7a7 comment=#858a9e gray_dark=#6a6e80 gray_darker=#35384a black=#1a1f35
 
 [app]
 # No bg, so Ghostty's background-opacity shows through (nvim uses transparent = true)
@@ -26,7 +26,7 @@ find_position = { fg = "#ff0cac", bg = "reset", italic = true }                 
 # Marker
 marker_copied   = { fg = "#55ba30", bg = "#55ba30" } # green
 marker_cut      = { fg = "#e04a5f", bg = "#e04a5f" } # red
-marker_marked   = { fg = "#97c7e9", bg = "#97c7e9" } # blue_light
+marker_marked   = { fg = "#74c4ee", bg = "#74c4ee" } # blue_light
 marker_selected = { fg = "#f25e01", bg = "#f25e01" } # orange
 
 # Count
@@ -36,7 +36,7 @@ count_selected = { fg = "#0c1021", bg = "#f25e01" } # bg, orange
 
 # Border
 border_symbol = "│"
-border_style  = { fg = "#505257" } # gray_dark
+border_style  = { fg = "#6a6e80" } # gray_dark
 
 
 [tabs]
@@ -57,9 +57,9 @@ unset_alt  = { fg = "#a4a7a7", bg = "#35384a" }              # gray, gray_darker
 
 
 [indicator]
-parent  = { fg = "#0c1021", bg = "#97c7e9" } # bg, blue_light
-current = { fg = "#0c1021", bg = "#6b8ab8" } # bg, blue
-preview = { fg = "#0c1021", bg = "#97c7e9" } # bg, blue_light
+parent  = { fg = "#0c1021", bg = "#74c4ee" } # bg, blue_light
+current = { fg = "#0c1021", bg = "#6a94ea" } # bg, blue
+preview = { fg = "#0c1021", bg = "#74c4ee" } # bg, blue_light
 
 
 [status]
@@ -67,14 +67,14 @@ sep_left  = { open = "", close = "" }
 sep_right = { open = "", close = "" }
 
 progress_label  = { fg = "#fdfff1", bold = true }               # fg
-progress_normal = { fg = "#6b8ab8", bg = "#35384a" }            # blue, gray_darker
+progress_normal = { fg = "#6a94ea", bg = "#35384a" }            # blue, gray_darker
 progress_error  = { fg = "#e04a5f", bg = "#35384a" }            # red, gray_darker
 
-perm_type  = { fg = "#6b8ab8" } # blue
+perm_type  = { fg = "#6a94ea" } # blue
 perm_read  = { fg = "#b3f63a" } # yellow
 perm_write = { fg = "#e04a5f" } # red
 perm_exec  = { fg = "#55ba30" } # green
-perm_sep   = { fg = "#505257" } # gray_dark
+perm_sep   = { fg = "#6a6e80" } # gray_dark
 
 
 [input]
@@ -87,14 +87,14 @@ selected = { bg = "#35384a" }             # gray_darker
 
 [pick]
 # Matches nvim SnacksPickerBorder / SnacksPickerSelected
-border   = { fg = "#97c7e9" }                             # blue_light
+border   = { fg = "#74c4ee" }                             # blue_light
 active   = { fg = "#fdfff1", bg = "#1a1f35", bold = true } # fg, bg_light
 inactive = { fg = "#d8d9c8" }                             # fg_dim
 
 
 [confirm]
-border  = { fg = "#97c7e9" }                              # blue_light
-title   = { fg = "#97c7e9", bold = true }
+border  = { fg = "#74c4ee" }                              # blue_light
+title   = { fg = "#74c4ee", bold = true }
 body    = {}
 list    = {}
 btn_yes = { reversed = true }
@@ -103,12 +103,12 @@ btn_no  = {}
 
 [cmp]
 # Matches Pmenu/Cmp
-border = { fg = "#97c7e9" } # blue_light
+border = { fg = "#74c4ee" } # blue_light
 
 
 [tasks]
-border  = { fg = "#97c7e9" }                              # blue_light
-title   = { fg = "#97c7e9", bold = true }
+border  = { fg = "#74c4ee" }                              # blue_light
+title   = { fg = "#74c4ee", bold = true }
 hovered = { fg = "#fdfff1", bg = "#1a1f35", bold = true } # fg, bg_light
 
 
@@ -116,14 +116,14 @@ hovered = { fg = "#fdfff1", bg = "#1a1f35", bold = true } # fg, bg_light
 # Matches nvim WhichKey highlights
 mask            = { bg = "#0a0d1a" } # bg_dark
 cand            = { fg = "#b3f63a" } # yellow
-rest            = { fg = "#97c7e9" } # blue_light
+rest            = { fg = "#74c4ee" } # blue_light
 desc            = { fg = "#d8d9c8" } # fg_dim
 separator       = "  "
-separator_style = { fg = "#505257" } # gray_dark
+separator_style = { fg = "#6a6e80" } # gray_dark
 
 
 [help]
-on      = { fg = "#97c7e9" }                              # blue_light
+on      = { fg = "#74c4ee" }                              # blue_light
 run     = { fg = "#ff0cac" }                              # magenta
 desc    = { fg = "#a4a7a7" }                              # gray
 hovered = { bg = "#1a1f35", fg = "#fdfff1", bold = true } # bg_light, fg
@@ -132,20 +132,20 @@ footer  = { fg = "#d8d9c8", bg = "#0c1021" }              # fg_dim, bg
 
 [notify]
 # Matches Diagnostic highlights
-title_info  = { fg = "#eadbb8" } # cream
-title_warn  = { fg = "#b3f63a" } # yellow
+title_info  = { fg = "#74c4ee" } # blue_light
+title_warn  = { fg = "#ffb454" } # amber
 title_error = { fg = "#e04a5f" } # red
 
 
 [filetype]
 rules = [
   # General filetypes
-  { mime = "image/*", fg = "#97c7e9" },                                # blue_light
+  { mime = "image/*", fg = "#74c4ee" },                                # blue_light
   { mime = "video/*", fg = "#ea9a86" },                                # peach
   { mime = "audio/*", fg = "#ff0cac" },                                # magenta
   { mime = "application/{zip,rar,7z*,tar,gzip,xz,zstd,bzip*,lzma,compress,archive,cpio,arj,xar,ms-cab*}", fg = "#e04a5f" }, # red
   { mime = "application/{pdf,doc,rtf}", fg = "#55ba30" },              # green
-  { mime = "vfs/{absent,stale}", fg = "#505257" },                     # gray_dark
+  { mime = "vfs/{absent,stale}", fg = "#6a6e80" },                     # gray_dark
 
   # Special file
   { url = "*", is = "orphan", bg = "#e04a5f" },
@@ -155,17 +155,17 @@ rules = [
 
   # Fallbacks based on the Snacks explorer mappings. First match wins, and
   # patterns without a trailing "/" only match files.
-  { url = "*", is = "link", fg = "#97c7e9" },  # blue_light (symlinked file)
-  { url = "*/", is = "link", fg = "#97c7e9" }, # blue_light (symlinked dir)
-  { url = ".*", fg = "#505257" },              # gray_dark (SnacksPickerPathHidden)
-  { url = ".*/", fg = "#505257" },             # gray_dark (hidden dir)
+  { url = "*", is = "link", fg = "#74c4ee" },  # blue_light (symlinked file)
+  { url = "*/", is = "link", fg = "#74c4ee" }, # blue_light (symlinked dir)
+  { url = ".*", fg = "#6a6e80" },              # gray_dark (SnacksPickerPathHidden)
+  { url = ".*/", fg = "#6a6e80" },             # gray_dark (hidden dir)
   { url = "*/", fg = "#b3f63a", bold = true }, # yellow (Directory)
   { url = "*", fg = "#fdfff1" },               # fg
 ]
 
 
 [spot]
-border   = { fg = "#97c7e9" }                          # blue_light
-title    = { fg = "#97c7e9", bold = true }
-tbl_cell = { fg = "#97c7e9", reversed = true }
+border   = { fg = "#74c4ee" }                          # blue_light
+title    = { fg = "#74c4ee", bold = true }
+tbl_cell = { fg = "#74c4ee", reversed = true }
 tbl_col  = { bold = true }

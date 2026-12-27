@@ -15,13 +15,13 @@ cursor-text = #0c1021
 # like nvim's Visual)
 selection-background = #35384a
 # blue_dark
-split-divider-color = #3c5ea9
+split-divider-color = #5a70ae
 # bg_dark
 unfocused-split-fill = #0a0d1a
 
 # ANSI Color Palette (0-15)
 # black
-palette = 0=#272822
+palette = 0=#1a1f35
 # red
 palette = 1=#e04a5f
 # green
@@ -29,16 +29,16 @@ palette = 2=#55ba30
 # yellow (cream)
 palette = 3=#eadbb8
 # blue
-palette = 4=#6b8ab8
+palette = 4=#6a94ea
 # magenta
 palette = 5=#ff0cac
 # cyan (blue_light)
-palette = 6=#97c7e9
+palette = 6=#74c4ee
 # white (fg_dim)
 palette = 7=#d8d9c8
 
 # bright black (gray_dark)
-palette = 8=#505257
+palette = 8=#6a6e80
 # bright red (orange)
 palette = 9=#f25e01
 # bright green (yellow)
@@ -46,10 +46,10 @@ palette = 10=#b3f63a
 # bright yellow (peach)
 palette = 11=#ea9a86
 # bright blue (blue_light)
-palette = 12=#97c7e9
+palette = 12=#74c4ee
 # bright magenta
 palette = 13=#ff0cac
 # bright cyan (blue_light)
-palette = 14=#97c7e9
+palette = 14=#74c4ee
 # bright white (fg)
 palette = 15=#fdfff1

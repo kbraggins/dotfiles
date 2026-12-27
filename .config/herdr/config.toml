@@ -21,7 +21,7 @@ panel_bg    = "#0c1021" # bg
 surface0    = "#1a1f35" # bg_light
 surface1    = "#35384a" # gray_darker
 surface_dim = "#0a0d1a" # bg_dark
-overlay0    = "#505257" # gray_dark
+overlay0    = "#6a6e80" # gray_dark
 overlay1    = "#a4a7a7" # gray
 text        = "#fdfff1" # fg
 subtext0    = "#d8d9c8" # fg_dim
@@ -30,8 +30,8 @@ mauve       = "#ff0cac" # magenta
 green       = "#55ba30" # green
 yellow      = "#b3f63a" # yellow
 red         = "#e04a5f" # red
-blue        = "#6b8ab8" # blue
-teal        = "#97c7e9" # blue_light
+blue        = "#6a94ea" # blue
+teal        = "#74c4ee" # blue_light
 peach       = "#ea9a86" # peach
 
 [terminal]
