@@ -1,0 +1,55 @@
+# Dawnhaven colorscheme (light counterpart to duskhaven)
+# Palette source: ~/dev/lua/duskhaven.nvim/lua/duskhaven/palette_dawn.lua
+# ANSI slots mirror ~/dev/lua/duskhaven.nvim/lua/duskhaven/terminal.lua
+
+# Base colors
+background = #fbf8ec
+foreground = #0c1021
+
+# Cursor & Selection
+# orange
+cursor-color = #c04800
+# bg
+cursor-text = #fbf8ec
+# gray_darker (no selection-foreground, so text keeps its own colors,
+# like nvim's Visual)
+selection-background = #d5d5de
+# blue_dark
+split-divider-color = #5f6fa8
+# bg_dark
+unfocused-split-fill = #f4f0e1
+
+# ANSI Color Palette (0-15)
+# black
+palette = 0=#e6dfca
+# red
+palette = 1=#b80f34
+# green
+palette = 2=#007a48
+# yellow (amber)
+palette = 3=#8f6500
+# blue
+palette = 4=#2456d6
+# magenta
+palette = 5=#c80086
+# cyan (blue_light)
+palette = 6=#007590
+# white (fg_dim)
+palette = 7=#33384f
+
+# bright black (gray_dark)
+palette = 8=#85899b
+# bright red (orange)
+palette = 9=#c04800
+# bright green (yellow)
+palette = 10=#557200
+# bright yellow (peach)
+palette = 11=#a34e63
+# bright blue (blue_light)
+palette = 12=#007590
+# bright magenta
+palette = 13=#c80086
+# bright cyan (blue_light)
+palette = 14=#007590
+# bright white (fg)
+palette = 15=#0c1021

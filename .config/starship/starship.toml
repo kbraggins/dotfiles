@@ -3,7 +3,7 @@ scan_timeout = 100
 command_timeout = 1000
 follow_symlinks = false
 add_newline = false
-palette = "duskhaven"
+palette = "haven"
 
 format = """
  [](base)\
@@ -507,6 +507,44 @@ format = "[ $symbol( $version) ]($style)"
 
 # ----- Palettes -----
 
+# Follows the terminal's theme: values are ANSI slots (0-15), so the prompt is
+# duskhaven in dark mode and dawnhaven in light mode with no switching. Slots are
+# set in ~/.config/ghostty/themes/{duskhaven,dawnhaven}, which Rex imports.
+[palettes.haven]
+# --- background ---
+crust = "0"  # bg_dark (nearest slot)
+mantle = "0"  # bg (nearest slot)
+base = "0"  # bg_light, git branch bg
+
+overlay2 = "8"  # gray (nearest slot)
+overlay1 = "8"  # gray (nearest slot)
+overlay0 = "8"  # gray_dark
+
+surface2 = "8"  # gray_dark
+surface1 = "0"  # gray_darker (nearest slot)
+surface0 = "0"  # gray_darker (nearest slot)
+
+# --- text ---
+text = "15"  # fg
+subtext1 = "7"  # fg_dim
+subtext0 = "7"  # fg_dim
+
+# --- accents (terminal) ---
+rosewater = "3"  # cream
+flamingo = "11"  # peach
+pink = "5"  # magenta
+mauve = "5"  # magenta
+red = "1"  # red
+maroon = "1"  # red
+peach = "9"  # orange
+yellow = "10"  # yellow
+green = "2"  # green
+teal = "6"  # blue_light
+sky = "6"  # blue_light
+sapphire = "4"  # blue, dir fg
+blue = "4"  # blue
+lavender = "6"  # blue_light, git branch fg
+
 [palettes.duskhaven]
 # --- background ---
 crust = "#0a0d1a"  # bg_dark
@@ -541,6 +579,41 @@ sky = "#74c4ee"  # blue_light
 sapphire = "#6a94ea"  # blue, dir fg
 blue = "#6a94ea"  # blue
 lavender = "#74c4ee"  # blue_light, git branch fg
+
+[palettes.dawnhaven]
+# --- background ---
+crust = "#f4f0e1"  # bg_dark
+mantle = "#fbf8ec"  # bg
+base = "#e6dfca"  # bg_light, git branch bg
+
+overlay2 = "#5b5f68"  # gray
+overlay1 = "#5b5f68"  # gray
+overlay0 = "#85899b"  # gray_dark
+
+surface2 = "#85899b"  # gray_dark
+surface1 = "#d5d5de"  # gray_darker
+surface0 = "#d5d5de"  # gray_darker
+
+# --- text ---
+text = "#0c1021"  # fg
+subtext1 = "#33384f"  # fg_dim
+subtext0 = "#33384f"  # fg_dim
+
+# --- accents (dawnhaven) ---
+rosewater = "#6b5226"  # cream
+flamingo = "#a34e63"  # peach
+pink = "#c80086"  # magenta
+mauve = "#c80086"  # magenta
+red = "#b80f34"  # red
+maroon = "#b80f34"  # red
+peach = "#c04800"  # orange
+yellow = "#557200"  # yellow
+green = "#007a48"  # green
+teal = "#007590"  # blue_light
+sky = "#007590"  # blue_light
+sapphire = "#2456d6"  # blue, dir fg
+blue = "#2456d6"  # blue
+lavender = "#007590"  # blue_light, git branch fg
 
 [palettes.custom1]
 # --- background ---
